@@ -1,0 +1,16 @@
+# Binaries
+# (If your executable has a specific name, add it here. Example: my-app)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Dependency directories (optional, depending on if you use vendor)
+vendor/
